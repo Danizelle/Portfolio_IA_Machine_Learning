@@ -1,36 +1,5 @@
-# Dados brutos e derivados (grandes demais para o Git; veja "Obtenha os dados" no README)
-projeto*/dados/
-projeto4_deep_learning/recortes/
-projeto4_deep_learning/modelos/
-*.pt
-*.npz
-*.gz
-*.tif
-
-# Arquivos locais de execução (logs, scripts com caminhos da máquina, cópias)
-_local/
-
-# Python
 __pycache__/
-*.py[cod]
-.venv/
-venv/
-.ipynb_checkpoints/
-
-# LaTeX (artefatos de compilação)
-relatorio/*.aux
-relatorio/*.bbl
-relatorio/*.blg
-relatorio/*.log
-relatorio/*.out
-relatorio/*.toc
-relatorio/*.lof
-relatorio/*.lot
-relatorio/*.fls
-relatorio/*.fdb_latexmk
-relatorio/*.synctex.gz
-
-# Sistema
-.DS_Store
-Thumbs.db
-desktop.ini
+dados/
+recortes/
+modelos/
+_local/

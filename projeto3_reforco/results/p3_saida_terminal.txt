@@ -1,0 +1,34 @@
+[piscina] raio 1.0 m, plataforma 10 cm de raio, 349 células de lugar (sigma = 16 cm), passo 6 cm, limite 60 s
+[referência] nado ao acaso: latência média 50.9 s | sonda 8% no quadrante
+
+=== Ator-crítico (18s) ===
+   E1 latência por dia (s):  49.9  44.6  35.0  29.9  24.9  22.4  20.6  17.2
+   E2 sonda: 49% do tempo no quadrante-alvo (IC95 ± 14%)
+   E3 DMP, dias 4-9: tentativa 1 = 47.0 s, tentativa 2 = 48.3 s, ganho = -1.3 s (IC95 ± 3.1)
+   E4 erro de TD na plataforma: tentativas 1-4 = 0.88 -> últimas 4 = 0.00 | ao ser solto: 0.00 -> 0.18
+
+=== Ator-crítico + replay (19s) ===
+   E1 latência por dia (s):  45.9  26.0  14.6   9.0   6.7   6.0   5.3   4.9
+   E2 sonda: 92% do tempo no quadrante-alvo (IC95 ± 1%)
+   E3 DMP, dias 4-9: tentativa 1 = 49.1 s, tentativa 2 = 48.4 s, ganho = 0.7 s (IC95 ± 5.2)
+   E4 erro de TD na plataforma: tentativas 1-4 = 0.72 -> últimas 4 = -0.00 | ao ser solto: 0.01 -> 0.53
+
+=== SR (144s) ===
+   E1 latência por dia (s):  31.0  18.3  18.4  15.2  12.7  12.3  10.1  12.1
+   E2 sonda: 84% do tempo no quadrante-alvo (IC95 ± 4%)
+   E3 DMP, dias 4-9: tentativa 1 = 52.5 s, tentativa 2 = 9.5 s, ganho = 43.1 s (IC95 ± 4.1)
+   E4 erro de TD na plataforma: tentativas 1-4 = 0.73 -> últimas 4 = 0.32 | ao ser solto: 0.02 -> 0.42
+
+=== SR + replay (336s) ===
+   E1 latência por dia (s):  32.5  20.0  26.3  27.8  33.6  36.9  33.4  36.4
+   E2 sonda: 70% do tempo no quadrante-alvo (IC95 ± 14%)
+   E3 DMP, dias 4-9: tentativa 1 = 51.3 s, tentativa 2 = 15.9 s, ganho = 35.4 s (IC95 ± 5.0)
+   E4 erro de TD na plataforma: tentativas 1-4 = 0.76 -> últimas 4 = 0.94 | ao ser solto: 0.04 -> 0.42
+
+=== controle: SR sem replay, passo do mapa x4 (71s) ===
+   E1 latência por dia (s):  30.0  22.7  28.4  34.6  36.8  35.3  38.8  37.0
+   dias 5-8: SR = 11.8 s
+   dias 5-8: SR + replay = 35.1 s
+   dias 5-8: SR passo x4 = 37.0 s
+
+[fim] 592s | figuras em figs/, números em results/p3_resultados.json

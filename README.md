@@ -30,8 +30,7 @@
 ├── projeto1_supervisionado/       # p1_supervisionado_tcga.py, p1_metastases_conformal.py
 ├── projeto2_nao_supervisionado/   # p2_magic_nao_supervisionado.py, p2_embeddings.py
 ├── projeto3_reforco/              # p3_rato_labirinto_aquatico.py
-├── projeto4_deep_learning/        # baixar_recortes.py, p4_unet_garimpo.py, p4_controle_rotulo.py
-└── relatorio/                     # Relatório em LaTeX
+└── projeto4_deep_learning/        # baixar_recortes.py, p4_unet_garimpo.py, p4_controle_rotulo.py
 ```
 
 Cada projeto guarda as figuras em `figs/` e os resultados em `results/`.
