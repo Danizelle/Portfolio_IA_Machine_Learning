@@ -1,0 +1,922 @@
+{
+  "n_cartas": 32119,
+  "k": 30,
+  "silhueta_k": {
+    "8": 0.09657269201001105,
+    "12": 0.11528707125664023,
+    "16": 0.12512164923628355,
+    "20": 0.12582804275746348,
+    "24": 0.14789286282783265,
+    "30": 0.17562860461479268,
+    "40": 0.1716507081405425
+  },
+  "metodos": {
+    "Aleatório (piso)": {
+      "k": 30,
+      "ruido": 0.0,
+      "ari_cor": -4.7177807139276747e-05,
+      "nmi_cor": 0.0008573321486313653,
+      "nmi_tipo": 0.001537893505318937,
+      "silhueta": -0.019729004712822604
+    },
+    "k-means (TF-IDF)": {
+      "k": 30,
+      "ruido": 0.0,
+      "ari_cor": 0.020917984392926213,
+      "nmi_cor": 0.06776057097247361,
+      "nmi_tipo": 0.11504315503602604,
+      "silhueta": 0.14351269953112641
+    },
+    "k-means (LSA)": {
+      "k": 30,
+      "ruido": 0.0,
+      "ari_cor": 0.021064817375584764,
+      "nmi_cor": 0.06990341534634284,
+      "nmi_tipo": 0.0908437556642893,
+      "silhueta": 0.11031595542817291
+    },
+    "NMF (tópico dominante)": {
+      "k": 30,
+      "ruido": 0.0,
+      "ari_cor": 0.024257379389787018,
+      "nmi_cor": 0.06993673343816648,
+      "nmi_tipo": 0.13523498717998472,
+      "silhueta": 0.1441985833740141
+    },
+    "GMM (LSA, 30 dim.)": {
+      "k": 30,
+      "ruido": 0.0,
+      "ari_cor": 0.023965012588056177,
+      "nmi_cor": 0.06906681595456003,
+      "nmi_tipo": 0.1307467224132849,
+      "silhueta": 0.1379975749338041
+    },
+    "UMAP + HDBSCAN": {
+      "k": 95,
+      "ruido": 0.15009807279180548,
+      "ari_cor": 0.016967729039729536,
+      "nmi_cor": 0.08588272981184501,
+      "nmi_tipo": 0.12511751448552164,
+      "silhueta": 0.11818187680910307
+    }
+  },
+  "grupos": [
+    {
+      "grupo": 18,
+      "n": 6702,
+      "cor_dominante": "U",
+      "pureza": 0.17591763652641002,
+      "termos": [
+        "counter",
+        "as",
+        "on",
+        "counter on",
+        "n counter",
+        "destroy",
+        "put a",
+        "destroy target"
+      ],
+      "cartas": [
+        "Phylactery Lich",
+        "Dramatist's Puppet",
+        "Quarry Hauler"
+      ]
+    },
+    {
+      "grupo": 19,
+      "n": 1778,
+      "cor_dominante": "R",
+      "pureza": 0.5427446569178853,
+      "termos": [
+        "deals",
+        "damage",
+        "damage to",
+        "n damage",
+        "deals n",
+        "to",
+        "to target",
+        "~ deals"
+      ],
+      "cartas": [
+        "Chandra, Pyrogenius",
+        "Fire and Brimstone",
+        "Farideh's Fireball"
+      ]
+    },
+    {
+      "grupo": 13,
+      "n": 1602,
+      "cor_dominante": "U",
+      "pureza": 0.23595505617977527,
+      "termos": [
+        "return",
+        "graveyard to",
+        "from your",
+        "return target",
+        "hand",
+        "your graveyard",
+        "graveyard",
+        "card from"
+      ],
+      "cartas": [
+        "Sam's Desperate Rescue",
+        "Aether Helix",
+        "Disturbed Burial"
+      ]
+    },
+    {
+      "grupo": 21,
+      "n": 1600,
+      "cor_dominante": "R",
+      "pureza": 0.1775,
+      "termos": [
+        "gains",
+        "until end",
+        "of turn",
+        "end of",
+        "until",
+        "end",
+        "turn",
+        "creature gains"
+      ],
+      "cartas": [
+        "Undying Evil",
+        "Shriek of Dread",
+        "Baton of Morale"
+      ]
+    },
+    {
+      "grupo": 24,
+      "n": 1591,
+      "cor_dominante": "U",
+      "pureza": 0.3689503456945317,
+      "termos": [
+        "a card",
+        "draw",
+        "draw a",
+        "card",
+        "discard",
+        "discard a",
+        "enters draw",
+        "then discard"
+      ],
+      "cartas": [
+        "Deduce",
+        "Steady Progress",
+        "Contentious Plan"
+      ]
+    },
+    {
+      "grupo": 20,
+      "n": 1434,
+      "cor_dominante": "Multi",
+      "pureza": 0.21827057182705717,
+      "termos": [
+        "token",
+        "create a",
+        "creature token",
+        "create",
+        "n corpal",
+        "a n",
+        "corpal",
+        "token with"
+      ],
+      "cartas": [
+        "Hard Evidence",
+        "Call of the Conclave",
+        "Trumpeting Herd"
+      ]
+    },
+    {
+      "grupo": 5,
+      "n": 1337,
+      "cor_dominante": "B",
+      "pureza": 0.37995512341062077,
+      "termos": [
+        "life",
+        "n life",
+        "you gain",
+        "gain n",
+        "gain",
+        "loses n",
+        "loses",
+        "life and"
+      ],
+      "cartas": [
+        "Qarsi Sadist",
+        "Dakmor Ghoul",
+        "Highway Robber"
+      ]
+    },
+    {
+      "grupo": 6,
+      "n": 1288,
+      "cor_dominante": "Multi",
+      "pureza": 0.47282608695652173,
+      "termos": [
+        "add",
+        "simtap add",
+        "simtap",
+        "add simcor",
+        "this land",
+        "land enters",
+        "simcor",
+        "enters tapped"
+      ],
+      "cartas": [
+        "Tangled Florahedron // Tangled Vale",
+        "Library",
+        "Dining Room"
+      ]
+    },
+    {
+      "grupo": 15,
+      "n": 1171,
+      "cor_dominante": "G",
+      "pureza": 0.23740392826643894,
+      "termos": [
+        "n until",
+        "gets",
+        "gets n",
+        "until end",
+        "of turn",
+        "end of",
+        "until",
+        "creature gets"
+      ],
+      "cartas": [
+        "Deceive the Messenger",
+        "Jace's Scrutiny",
+        "Auspicious Arrival"
+      ]
+    },
+    {
+      "grupo": 17,
+      "n": 1111,
+      "cor_dominante": "U",
+      "pureza": 0.1935193519351935,
+      "termos": [
+        "simcor",
+        "simgen simcor",
+        "simgen",
+        "simcor simcor",
+        "regenerate",
+        "simcor regenerate",
+        "regenerate this",
+        "simcor simtap"
+      ],
+      "cartas": [
+        "Echoes of the Kin Tree",
+        "Spikewheel Acrobat",
+        "Brotherhood Ambushers"
+      ]
+    },
+    {
+      "grupo": 16,
+      "n": 972,
+      "cor_dominante": "U",
+      "pureza": 0.2417695473251029,
+      "termos": [
+        "can't",
+        "can't be",
+        "creature can't",
+        "be",
+        "be blocked",
+        "blocked",
+        "block",
+        "can't block"
+      ],
+      "cartas": [
+        "Inkfathom Infiltrator",
+        "Tormented Soul",
+        "Changeling Outcast"
+      ]
+    },
+    {
+      "grupo": 10,
+      "n": 939,
+      "cor_dominante": "W",
+      "pureza": 0.29605963791267303,
+      "termos": [
+        "get n",
+        "get",
+        "control get",
+        "creatures",
+        "creatures you",
+        "you control",
+        "control",
+        "n n"
+      ],
+      "cartas": [
+        "Faerie Noble",
+        "Summon: Choco/Mog",
+        "Battle Frenzy"
+      ]
+    },
+    {
+      "grupo": 2,
+      "n": 933,
+      "cor_dominante": "B",
+      "pureza": 0.23365487674169347,
+      "termos": [
+        "upkeep",
+        "beginning",
+        "beginning of",
+        "the beginning",
+        "at the",
+        "at",
+        "your upkeep",
+        "of your"
+      ],
+      "cartas": [
+        "Growing Ranks",
+        "Tolarian Serpent",
+        "Think Tank"
+      ]
+    },
+    {
+      "grupo": 25,
+      "n": 916,
+      "cor_dominante": "Multi",
+      "pureza": 0.259825327510917,
+      "termos": [
+        "beginning of",
+        "the beginning",
+        "beginning",
+        "at the",
+        "at",
+        "end step",
+        "step",
+        "the"
+      ],
+      "cartas": [
+        "Lighthouse Chronologist",
+        "Determined Iteration",
+        "Crystal Golem"
+      ]
+    },
+    {
+      "grupo": 22,
+      "n": 915,
+      "cor_dominante": "R",
+      "pureza": 0.253551912568306,
+      "termos": [
+        "top",
+        "library",
+        "the top",
+        "top card",
+        "card of",
+        "of your",
+        "your library",
+        "play"
+      ],
+      "cartas": [
+        "Fblthp, Lost on the Range",
+        "Precognition Field",
+        "Korlessa, Scale Singer"
+      ]
+    },
+    {
+      "grupo": 1,
+      "n": 725,
+      "cor_dominante": "B",
+      "pureza": 0.26068965517241377,
+      "termos": [
+        "the battlefield",
+        "battlefield",
+        "under",
+        "battlefield under",
+        "the",
+        "to the",
+        "return",
+        "owner's control"
+      ],
+      "cartas": [
+        "Slip On the Ring",
+        "Soulherder",
+        "Faceless Devourer"
+      ]
+    },
+    {
+      "grupo": 0,
+      "n": 720,
+      "cor_dominante": "Multi",
+      "pureza": 0.2986111111111111,
+      "termos": [
+        "instant",
+        "or sorcery",
+        "instant or",
+        "sorcery",
+        "spell",
+        "sorcery spell",
+        "cast",
+        "copy"
+      ],
+      "cartas": [
+        "Unbound Flourishing",
+        "Harness the Storm",
+        "Thousand-Year Storm"
+      ]
+    },
+    {
+      "grupo": 29,
+      "n": 659,
+      "cor_dominante": "G",
+      "pureza": 0.2488619119878604,
+      "termos": [
+        "your library",
+        "library",
+        "of your",
+        "cards of",
+        "top",
+        "the top",
+        "the rest",
+        "rest"
+      ],
+      "cartas": [
+        "Gift of the Gargantuan",
+        "Ancient Stirrings",
+        "Dig Through Time"
+      ]
+    },
+    {
+      "grupo": 8,
+      "n": 596,
+      "cor_dominante": "R",
+      "pureza": 0.6996644295302014,
+      "termos": [
+        "to any",
+        "any target",
+        "any",
+        "n damage",
+        "deals n",
+        "deals",
+        "damage to",
+        "damage"
+      ],
+      "cartas": [
+        "Arc Trail",
+        "Boulder Dash",
+        "Volt Charge"
+      ]
+    },
+    {
+      "grupo": 23,
+      "n": 583,
+      "cor_dominante": "Incolor",
+      "pureza": 0.5540308747855918,
+      "termos": [
+        "equipped creature",
+        "equipped",
+        "equip",
+        "equip simgen",
+        "creature gets",
+        "gets n",
+        "gets",
+        "equipment"
+      ],
+      "cartas": [
+        "Steelclaw Lance",
+        "Dúnedain Blade",
+        "Thinking Cap"
+      ]
+    },
+    {
+      "grupo": 3,
+      "n": 581,
+      "cor_dominante": "U",
+      "pureza": 0.22547332185886404,
+      "termos": [
+        "less to",
+        "simgen less",
+        "cast",
+        "to cast",
+        "less",
+        "costs",
+        "costs simgen",
+        "spell costs"
+      ],
+      "cartas": [
+        "Urza's Filter",
+        "Uthros Psionicist",
+        "Helm of Awakening"
+      ]
+    },
+    {
+      "grupo": 12,
+      "n": 557,
+      "cor_dominante": "W",
+      "pureza": 0.25673249551166966,
+      "termos": [
+        "tokens",
+        "creature tokens",
+        "create",
+        "n corpal",
+        "create two",
+        "corpal",
+        "two n",
+        "tokens with"
+      ],
+      "cartas": [
+        "Recruitment Drive",
+        "Carrion Call",
+        "Release the Dogs"
+      ]
+    },
+    {
+      "grupo": 14,
+      "n": 540,
+      "cor_dominante": "W",
+      "pureza": 0.5685185185185185,
+      "termos": [
+        "prevent",
+        "would",
+        "dealt",
+        "be dealt",
+        "damage that",
+        "that would",
+        "would be",
+        "dealt to"
+      ],
+      "cartas": [
+        "Kjeldoran Royal Guard",
+        "Shield of the Ages",
+        "Oracle's Attendants"
+      ]
+    },
+    {
+      "grupo": 9,
+      "n": 533,
+      "cor_dominante": "W",
+      "pureza": 0.3883677298311445,
+      "termos": [
+        "strike",
+        "first strike",
+        "first",
+        "strike until",
+        "gains first",
+        "double strike",
+        "flying first",
+        "double"
+      ],
+      "cartas": [
+        "Gearshift Ace",
+        "Deft Duelist",
+        "Livonya Silone"
+      ]
+    },
+    {
+      "grupo": 11,
+      "n": 511,
+      "cor_dominante": "G",
+      "pureza": 0.436399217221135,
+      "termos": [
+        "onto the",
+        "onto",
+        "search",
+        "library for",
+        "then shuffle",
+        "search your",
+        "shuffle",
+        "for a"
+      ],
+      "cartas": [
+        "Into the North",
+        "Terramorph",
+        "Coming Attraction"
+      ]
+    },
+    {
+      "grupo": 7,
+      "n": 480,
+      "cor_dominante": "G",
+      "pureza": 0.23125,
+      "termos": [
+        "search your",
+        "search",
+        "shuffle",
+        "then shuffle",
+        "into your",
+        "library for",
+        "your library",
+        "reveal"
+      ],
+      "cartas": [
+        "Illicit Shipment",
+        "Cateran Summons",
+        "Eerie Procession"
+      ]
+    },
+    {
+      "grupo": 27,
+      "n": 413,
+      "cor_dominante": "U",
+      "pureza": 0.3583535108958838,
+      "termos": [
+        "flying",
+        "flying when",
+        "prowess",
+        "with flying",
+        "flying vigilance",
+        "flash flying",
+        "block only",
+        "only creatures"
+      ],
+      "cartas": [
+        "Aven Squire",
+        "Waveskimmer Aven",
+        "Conclave Equenaut"
+      ]
+    },
+    {
+      "grupo": 26,
+      "n": 371,
+      "cor_dominante": "U",
+      "pureza": 0.3638814016172507,
+      "termos": [
+        "a copy",
+        "copy of",
+        "copy",
+        "that's a",
+        "token that's",
+        "a token",
+        "that's",
+        "token"
+      ],
+      "cartas": [
+        "The Apprentice's Folly",
+        "Reg Barclay, Fidgety Fantasist",
+        "Quantum Misalignment"
+      ]
+    },
+    {
+      "grupo": 4,
+      "n": 362,
+      "cor_dominante": "R",
+      "pureza": 0.2983425414364641,
+      "termos": [
+        "simcor this",
+        "n until",
+        "creature gets",
+        "gets n",
+        "gets",
+        "of turn",
+        "until end",
+        "end of"
+      ],
+      "cartas": [
+        "Chartooth Cougar",
+        "Kjeldoran Knight",
+        "Soltari Crusader"
+      ]
+    },
+    {
+      "grupo": 28,
+      "n": 199,
+      "cor_dominante": "G",
+      "pureza": 0.45226130653266333,
+      "termos": [
+        "trample",
+        "shroud",
+        "have trample",
+        "cascade",
+        "exalted",
+        "rampage n",
+        "rampage",
+        "bloodthirst n"
+      ],
+      "cartas": [
+        "Rhox Charger",
+        "Inkwell Leviathan",
+        "Kodama of the North Tree"
+      ]
+    }
+  ],
+  "vazamento": {
+    "limpo": {
+      "k": 30,
+      "ruido": 0.0,
+      "ari_cor": 0.021064817375584764,
+      "nmi_cor": 0.06990341534634284,
+      "nmi_tipo": 0.0908437556642893,
+      "silhueta": 0.11031595542817291
+    },
+    "vazado": {
+      "k": 30,
+      "ruido": 0.0,
+      "ari_cor": 0.022322042536965424,
+      "nmi_cor": 0.07691878040981488,
+      "nmi_tipo": 0.1353661083173275,
+      "silhueta": 0.1718888377922712
+    }
+  },
+  "vizinhos": {
+    "Counterspell": [
+      [
+        "Cancel",
+        1.0
+      ],
+      [
+        "Out of Bounds",
+        0.9998223258987737
+      ],
+      [
+        "Forceful Denial",
+        0.9991897123163602
+      ],
+      [
+        "Saruman's Trickery",
+        0.9983569564764141
+      ],
+      [
+        "Frazzle",
+        0.99049223656601
+      ],
+      [
+        "Neutralizing Blast",
+        0.9857998291934074
+      ],
+      [
+        "Fuel for the Cause",
+        0.980713932360922
+      ],
+      [
+        "Sinister Sabotage",
+        0.9754362637524527
+      ]
+    ],
+    "Lightning Bolt": [
+      [
+        "Explosive Impact",
+        1.0
+      ],
+      [
+        "Bee Sting",
+        1.0
+      ],
+      [
+        "Precision Bolt",
+        1.0
+      ],
+      [
+        "Open Fire",
+        1.0
+      ],
+      [
+        "Zuko's Offense",
+        1.0
+      ],
+      [
+        "Lightning Blast",
+        1.0
+      ],
+      [
+        "Tarfire",
+        1.0
+      ],
+      [
+        "Fire Ambush",
+        1.0
+      ]
+    ],
+    "Swords to Plowshares": [
+      [
+        "Infernal Reckoning",
+        0.8247179835887449
+      ],
+      [
+        "Essence Backlash",
+        0.7937384053896545
+      ],
+      [
+        "Phthisis",
+        0.7928477629036954
+      ],
+      [
+        "Backlash",
+        0.7846630772418852
+      ],
+      [
+        "Selfless Exorcist",
+        0.7805997804159406
+      ],
+      [
+        "Traitor's Roar",
+        0.7699250558884573
+      ],
+      [
+        "Kiku's Shadow",
+        0.7566812484804682
+      ],
+      [
+        "Wrack with Madness",
+        0.7566812484804682
+      ]
+    ],
+    "Sol Ring": [
+      [
+        "Ur-Golem's Eye",
+        0.9999999999999997
+      ],
+      [
+        "Weaver of Currents",
+        0.9999999999999997
+      ],
+      [
+        "Sisay's Ring",
+        0.9999999999999997
+      ],
+      [
+        "Sunastian Falconer",
+        0.9999999999999997
+      ],
+      [
+        "Kozilek's Channeler",
+        0.9999999999999997
+      ],
+      [
+        "Palladium Myr",
+        0.9999999999999997
+      ],
+      [
+        "Thran Dynamo",
+        0.9928348985124246
+      ],
+      [
+        "Muraganda Raceway",
+        0.9857799692770788
+      ]
+    ]
+  },
+  "atipicas": [
+    [
+      "Sapseep Forest",
+      2476579728.7722964
+    ],
+    [
+      "Jaheira, Friend of the Forest",
+      2454746309.050395
+    ],
+    [
+      "Strength of the Harvest // Haven of the Harvest",
+      2382401819.570467
+    ],
+    [
+      "Riftstone Portal",
+      2292440630.4773855
+    ],
+    [
+      "Smoldering Spires",
+      2080907646.2016923
+    ],
+    [
+      "Orochi Merge-Keeper",
+      2057729751.5198858
+    ],
+    [
+      "Foundry Champion",
+      1943811329.037104
+    ],
+    [
+      "Rimrock Knight // Boulder Rush",
+      1866429793.2191706
+    ],
+    [
+      "Priest of Titania",
+      1788609435.439086
+    ],
+    [
+      "Glimmerpost",
+      1766447169.5286157
+    ],
+    [
+      "Glasswing Grace // Age-Graced Chapel",
+      1757327458.032802
+    ],
+    [
+      "Makindi Stampede // Makindi Mesas",
+      1695952376.1554797
+    ],
+    [
+      "Vastwood Fortification // Vastwood Thicket",
+      1693316339.2088635
+    ],
+    [
+      "Karametra's Acolyte",
+      1639748403.0477536
+    ],
+    [
+      "Crypt of the Eternals",
+      1622881315.545199
+    ]
+  ],
+  "cartas_por_cor": {
+    "W": 4805,
+    "U": 4725,
+    "B": 4782,
+    "R": 4775,
+    "G": 4609,
+    "Multi": 5634,
+    "Incolor": 2789
+  }
+}

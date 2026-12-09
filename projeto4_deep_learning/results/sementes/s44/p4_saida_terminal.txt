@@ -1,0 +1,83 @@
+[ambiente] PyTorch 2.11.0+cu128 | dispositivo: NVIDIA GeForce RTX 5060 Ti
+[dados] 1038 recortes | 9 canais ['B02', 'B03', 'B04', 'B08', 'B11', 'B12', 'NDVI', 'MNDWI', 'BSI']
+   Tapajós   2022: 180 recortes
+   Tapajós   2024: 180 recortes
+   Kayapó    2022: 180 recortes
+   Kayapó    2024: 180 recortes
+   Yanomami  2022: 139 recortes
+   Yanomami  2024: 179 recortes
+[checagem] refletância mediana da floresta: vermelho=0.029 NIR=0.296 (esperado ~0,02-0,05 e ~0,20-0,40)
+[dados] fração de pixels de garimpo: 5.39% (desbalanceamento)
+[U-Net] 7.8 milhões de parâmetros (base=32)
+
+=== A_aleatorio: treino=721 validação=159 teste=158 ===
+   [A_aleatorio] época   1/40  perda=1.5413  IoU_val=0.087  (29s)
+   [A_aleatorio] época   6/40  perda=0.9679  IoU_val=0.541  (80s)
+   [A_aleatorio] época  11/40  perda=0.7254  IoU_val=0.396  (131s)
+   [A_aleatorio] época  16/40  perda=0.6852  IoU_val=0.647  (183s)
+   [A_aleatorio] época  21/40  perda=0.6565  IoU_val=0.498  (234s)
+   [A_aleatorio] época  26/40  perda=0.4823  IoU_val=0.664  (283s)
+   [A_aleatorio] época  31/40  perda=0.4719  IoU_val=0.688  (322s)
+   [A_aleatorio] época  36/40  perda=0.4438  IoU_val=0.699  (356s)
+   [A_aleatorio] época  40/40  perda=2210.8232  IoU_val=0.699  (384s)
+   Limiar espectral  IoU=0.243 F1=0.391 P=0.380 R=0.404 alarme(fácil)=0.43 alarme(difícil)=0.43
+   Random Forest     IoU=0.387 F1=0.558 P=0.586 R=0.532 alarme(fácil)=0.63 alarme(difícil)=0.49
+   U-Net             IoU=0.735 F1=0.847 P=0.871 R=0.825 alarme(fácil)=0.02 alarme(difícil)=0.02
+
+=== B_espacial_tapajos: treino=573 validação=105 teste=360 ===
+   [B_espacial_tapajos] época   1/40  perda=1.5350  IoU_val=0.061  (6s)
+   [B_espacial_tapajos] época   6/40  perda=0.9619  IoU_val=0.523  (38s)
+   [B_espacial_tapajos] época  11/40  perda=0.7891  IoU_val=0.320  (70s)
+   [B_espacial_tapajos] época  16/40  perda=0.5853  IoU_val=0.563  (105s)
+   [B_espacial_tapajos] época  21/40  perda=0.5982  IoU_val=0.625  (145s)
+   [B_espacial_tapajos] época  26/40  perda=0.5981  IoU_val=0.611  (186s)
+   [B_espacial_tapajos] época  31/40  perda=0.5374  IoU_val=0.653  (216s)
+   [B_espacial_tapajos] época  36/40  perda=0.4681  IoU_val=0.666  (243s)
+   [B_espacial_tapajos] época  40/40  perda=0.4412  IoU_val=0.675  (266s)
+   Limiar espectral  IoU=0.162 F1=0.279 P=0.379 R=0.220 alarme(fácil)=0.31 alarme(difícil)=0.10
+   Random Forest     IoU=0.341 F1=0.509 P=0.609 R=0.437 alarme(fácil)=0.42 alarme(difícil)=0.28
+   U-Net             IoU=0.679 F1=0.809 P=0.771 R=0.851 alarme(fácil)=0.05 alarme(difícil)=0.07
+
+=== B_espacial_kayapo: treino=576 validação=102 teste=360 ===
+   [B_espacial_kayapo] época   1/40  perda=1.5833  IoU_val=0.083  (10s)
+   [B_espacial_kayapo] época   6/40  perda=1.0297  IoU_val=0.593  (60s)
+   [B_espacial_kayapo] época  11/40  perda=0.7521  IoU_val=0.541  (111s)
+   [B_espacial_kayapo] época  16/40  perda=0.5874  IoU_val=0.665  (157s)
+   [B_espacial_kayapo] época  21/40  perda=0.5476  IoU_val=0.696  (204s)
+   [B_espacial_kayapo] época  26/40  perda=0.4903  IoU_val=0.578  (249s)
+   [B_espacial_kayapo] época  31/40  perda=0.4219  IoU_val=0.698  (293s)
+   [B_espacial_kayapo] época  36/40  perda=0.3793  IoU_val=0.678  (338s)
+   [B_espacial_kayapo] época  40/40  perda=0.3601  IoU_val=0.695  (378s)
+   Limiar espectral  IoU=0.173 F1=0.295 P=0.185 R=0.721 alarme(fácil)=0.91 alarme(difícil)=0.97
+   Random Forest     IoU=0.203 F1=0.337 P=0.222 R=0.701 alarme(fácil)=0.97 alarme(difícil)=0.97
+   U-Net             IoU=0.657 F1=0.793 P=0.801 R=0.784 alarme(fácil)=0.07 alarme(difícil)=0.15
+
+=== B_espacial_yanomami: treino=612 validação=108 teste=318 ===
+   [B_espacial_yanomami] época   1/40  perda=1.5014  IoU_val=0.054  (10s)
+   [B_espacial_yanomami] época   6/40  perda=0.9478  IoU_val=0.276  (63s)
+   [B_espacial_yanomami] época  11/40  perda=0.7051  IoU_val=0.513  (117s)
+   [B_espacial_yanomami] época  16/40  perda=0.5542  IoU_val=0.528  (175s)
+   [B_espacial_yanomami] época  21/40  perda=0.5105  IoU_val=0.587  (229s)
+   [B_espacial_yanomami] época  26/40  perda=0.5659  IoU_val=0.593  (281s)
+   [B_espacial_yanomami] época  31/40  perda=0.4066  IoU_val=0.602  (334s)
+   [B_espacial_yanomami] época  36/40  perda=0.4051  IoU_val=0.624  (384s)
+   [B_espacial_yanomami] época  40/40  perda=0.3698  IoU_val=0.623  (428s)
+   Limiar espectral  IoU=0.182 F1=0.308 P=0.309 R=0.307 alarme(fácil)=0.55 alarme(difícil)=0.52
+   Random Forest     IoU=0.190 F1=0.319 P=0.276 R=0.380 alarme(fácil)=0.66 alarme(difícil)=0.65
+   U-Net             IoU=0.574 F1=0.729 P=0.760 R=0.701 alarme(fácil)=0.07 alarme(difícil)=0.13
+
+=== C_temporal: treino=423 validação=76 teste=499 ===
+   [C_temporal] época   1/40  perda=1.5739  IoU_val=0.038  (4s)
+   [C_temporal] época   6/40  perda=1.0278  IoU_val=0.291  (24s)
+   [C_temporal] época  11/40  perda=0.8596  IoU_val=0.335  (45s)
+   [C_temporal] época  16/40  perda=0.6659  IoU_val=0.478  (66s)
+   [C_temporal] época  21/40  perda=0.6192  IoU_val=0.443  (85s)
+   [C_temporal] época  26/40  perda=0.5539  IoU_val=0.596  (104s)
+   [C_temporal] época  31/40  perda=0.5068  IoU_val=0.554  (123s)
+   [C_temporal] época  36/40  perda=0.5088  IoU_val=0.607  (142s)
+   [C_temporal] época  40/40  perda=0.5113  IoU_val=0.593  (171s)
+   Limiar espectral  IoU=0.180 F1=0.306 P=0.276 R=0.342 alarme(fácil)=0.45 alarme(difícil)=0.42 novo=0.318
+   Random Forest     IoU=0.314 F1=0.478 P=0.647 R=0.379 alarme(fácil)=0.45 alarme(difícil)=0.48 novo=0.314
+   U-Net             IoU=0.653 F1=0.790 P=0.877 R=0.719 alarme(fácil)=0.04 alarme(difícil)=0.05 novo=0.591
+
+[fim] figuras em figs/, números em results/p4_resultados.json

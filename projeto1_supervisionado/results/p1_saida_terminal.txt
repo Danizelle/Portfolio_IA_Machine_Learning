@@ -1,0 +1,41 @@
+[dados] matriz bruta: 20531 genes x 11069 amostras
+[dados] tumores primários com tipo conhecido: 9701 amostras
+[dados] 2812 amostras x 3000 genes | 29 tipos de tumor (66 a 100 amostras por tipo) | acaso = 0.034
+
+=== E1: modelos com validação cruzada aninhada ===
+   Piso (mais frequente)  acurácia=0.036 ± 0.000 | F1 macro=0.002 ± 0.000 |     0s
+   KNN (k=5)              acurácia=0.895 ± 0.012 | F1 macro=0.897 ± 0.011 |     1s
+   Random Forest          acurácia=0.909 ± 0.014 | F1 macro=0.910 ± 0.014 |     7s
+   Gradient Boosting      acurácia=0.893 ± 0.008 | F1 macro=0.894 ± 0.008 |    10s
+   SVM linear             acurácia=0.941 ± 0.007 | F1 macro=0.941 ± 0.007 |  1052s
+   Elastic net            acurácia=0.935 ± 0.006 | F1 macro=0.936 ± 0.006 |  2665s
+   melhor modelo (F1 macro): SVM linear
+   confusões mais frequentes (SVM linear): COAD→READ (32 amostras, 32%); READ→COAD (26 amostras, 26%); LGG→GBM (6 amostras, 6%); ESCA→STAD (6 amostras, 6%); UCEC→OV (5 amostras, 5%); STAD→ESCA (5 amostras, 5%)
+
+=== E2: caminho de regularização do elastic net ===
+   l1_ratio=0.1: [C=0.0005: 120 genes, 0.42] [C=0.001: 822 genes, 0.79] [C=0.002: 1467 genes, 0.88] [C=0.005: 1967 genes, 0.92] [C=0.01: 2291 genes, 0.92] [C=0.03: 2687 genes, 0.94] [C=0.1: 2985 genes, 0.94] [C=0.5: 3000 genes, 0.94]
+   l1_ratio=0.5: [C=0.0005: 0 genes, 0.04] [C=0.001: 0 genes, 0.04] [C=0.002: 18 genes, 0.25] [C=0.005: 228 genes, 0.82] [C=0.01: 414 genes, 0.89] [C=0.03: 806 genes, 0.93] [C=0.1: 1799 genes, 0.94] [C=0.5: 2967 genes, 0.94]
+   l1_ratio=0.95: [C=0.0005: 0 genes, 0.04] [C=0.001: 0 genes, 0.04] [C=0.002: 0 genes, 0.04] [C=0.005: 43 genes, 0.63] [C=0.01: 105 genes, 0.81] [C=0.03: 339 genes, 0.90] [C=0.1: 1027 genes, 0.93] [C=0.5: 2681 genes, 0.95]
+
+=== E3: vazamento de seleção de atributos ===
+   chance = 0.034
+   k=   10: rótulos embaralhados -> vazado=0.048  correto=0.037
+   k=   50: rótulos embaralhados -> vazado=0.048  correto=0.034
+   k=  200: rótulos embaralhados -> vazado=0.044  correto=0.036
+   k= 1000: rótulos embaralhados -> vazado=0.047  correto=0.035
+   rótulos verdadeiros (k=200): vazado=0.914  correto=0.910
+
+=== E4: genes escolhidos pelo elastic net x marcadores conhecidos ===
+   elastic net final (C=0,05; l1_ratio=0,9): 552 de 3000 genes com coeficiente != 0
+   BRCA  marcadores nos 20 genes mais fortes: {'GATA3': 5, 'ESR1': None} | top-5: ['TRPS1', 'LMX1B', 'PRLR', 'CYP4Z1', 'GATA3']
+   COAD  marcadores nos 20 genes mais fortes: {'CDX2': 17} | top-5: ['NOX1', 'HS6ST2', 'MAB21L2', 'L1TD1', 'GPA33']
+   GBM   marcadores nos 20 genes mais fortes: {'GFAP': 2, 'OLIG2': None} | top-5: ['RFX4', 'GFAP', 'CHI3L1', 'C1orf61', 'PIRT']
+   KIRC  marcadores nos 20 genes mais fortes: {'CA9': None} | top-5: ['NDUFA4L2', 'SLC3A1', 'CLEC18C', 'PTGER3', 'FXYD2']
+   LIHC  marcadores nos 20 genes mais fortes: {'ALB': 4, 'APOA1': None} | top-5: ['CPB2', 'ITIH1', 'SERPINC1', 'ALB', 'ASGR2']
+   LUAD  marcadores nos 20 genes mais fortes: {'NAPSA': 1, 'NKX2-1': None} | top-5: ['NAPSA', 'SFTPB', 'LGSN', 'SFTPA2', 'CYP2B7P1']
+   LUSC  marcadores nos 20 genes mais fortes: {'TP63': None, 'SOX2': None} | top-5: ['SFTPB', 'SFTPA2', 'LASS3', 'PTHLH', 'DAPL1']
+   PRAD  marcadores nos 20 genes mais fortes: {'KLK3': None, 'NKX3-1': 2} | top-5: ['TARP', 'NKX3-1', 'SLC45A3', 'ANO7', 'ACPP']
+   SKCM  marcadores nos 20 genes mais fortes: {'MLANA': 2, 'PMEL': None} | top-5: ['SLC45A2', 'MLANA', 'UCN2', 'MIA', 'FCRLA']
+   THCA  marcadores nos 20 genes mais fortes: {'TG': 1, 'TPO': None} | top-5: ['TG', 'TSHR', 'ZCCHC12', 'S100A5', 'SRL']
+
+[fim] 5249s | figuras em figs/, números em results/p1_resultados.json

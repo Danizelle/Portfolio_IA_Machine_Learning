@@ -1,0 +1,33 @@
+[dados] 39412 cartas no arquivo -> 32119 usadas (descartadas: {'não legal': 2694, 'layout': 3992, 'sem texto': 601, 'terreno básico': 6})
+[dados] cartas por cor: {np.str_('G'): 4609, np.str_('Incolor'): 2789, np.str_('U'): 4725, np.str_('W'): 4805, np.str_('R'): 4775, np.str_('Multi'): 5634, np.str_('B'): 4782}
+
+=== representações ===
+   exemplo de texto neutralizado: this card deals 3 damage to any target.
+   all-MiniLM-L6-v2: 32119 x 384 em 40s (cuda)
+   all-mpnet-base-v2: 32119 x 768 em 89s (cuda)
+   all-MiniLM-L6-v2: 32119 x 384 em 12s (cuda)
+   all-mpnet-base-v2: 32119 x 768 em 61s (cuda)
+
+=== E5: agrupamento (k-means, k=30) e sondagem linear (5 dobras) ===
+   TF-IDF + LSA  limpo  | NMI(cor)=0.073 ARI(cor)=0.023 NMI(tipo)=0.107 silhueta=0.166 | sondagem cor: acc.bal=0.523 F1=0.514 | sondagem tipo: acc.bal=0.732  (33s)
+   MiniLM        limpo  | NMI(cor)=0.078 ARI(cor)=0.026 NMI(tipo)=0.157 silhueta=0.081 | sondagem cor: acc.bal=0.533 F1=0.519 | sondagem tipo: acc.bal=0.822  (19s)
+   MPNet         limpo  | NMI(cor)=0.085 ARI(cor)=0.028 NMI(tipo)=0.142 silhueta=0.094 | sondagem cor: acc.bal=0.542 F1=0.529 | sondagem tipo: acc.bal=0.825  (19s)
+   TF-IDF + LSA  vazado | NMI(cor)=0.072 ARI(cor)=0.025 NMI(tipo)=0.123 silhueta=0.179 | sondagem cor: acc.bal=0.606 F1=0.595 | sondagem tipo: acc.bal=0.734  (4s)
+   MiniLM        vazado | NMI(cor)=0.085 ARI(cor)=0.030 NMI(tipo)=0.156 silhueta=0.089 | sondagem cor: acc.bal=0.595 F1=0.582 | sondagem tipo: acc.bal=0.821  (10s)
+   MPNet         vazado | NMI(cor)=0.086 ARI(cor)=0.028 NMI(tipo)=0.153 silhueta=0.081 | sondagem cor: acc.bal=0.594 F1=0.580 | sondagem tipo: acc.bal=0.825  (22s)
+
+   melhor sondagem (sem pistas): MPNet
+   acerto por cor: Branco=50%, Azul=62%, Preto=61%, Vermelho=58%, Verde=51%, Multicolor=31%, Incolor=66%
+   cartas monocoloridas cujo texto 'parece' de outra cor (menor prob. da cor real):
+      Ghost Hounds                        cor=B        parece=W        p=0.00
+      Root Cage                           cor=G        parece=U        p=0.00
+      Shifty Doppelganger                 cor=U        parece=R        p=0.00
+      Phyrexian Gremlins                  cor=B        parece=U        p=0.00
+      Angry Mob                           cor=W        parece=G        p=0.00
+      Steer Clear                         cor=W        parece=R        p=0.00
+      Rimescale Dragon                    cor=R        parece=U        p=0.00
+      Game of Chaos                       cor=R        parece=B        p=0.00
+      Fateful Handoff                     cor=B        parece=U        p=0.01
+      Fractured Loyalty                   cor=R        parece=U        p=0.01
+
+[fim] 340s | figs/fig_p2_embeddings.png, results/p2_embeddings.json

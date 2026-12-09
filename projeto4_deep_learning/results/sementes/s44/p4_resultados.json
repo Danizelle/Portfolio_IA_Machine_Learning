@@ -1,0 +1,175 @@
+{
+  "resultados": {
+    "A_aleatorio": {
+      "Limiar espectral": {
+        "iou": 0.24336239313041363,
+        "f1": 0.3914585071496334,
+        "precisao": 0.3798387026130527,
+        "revocacao": 0.4038116790292465,
+        "falso_alarme_negativo_facil": 0.42592592592592593,
+        "falso_alarme_negativo_dificil": 0.43137254901960786,
+        "regra": "NDVI < 0.40"
+      },
+      "Random Forest": {
+        "iou": 0.38667681027243256,
+        "f1": 0.5577028582405793,
+        "precisao": 0.5863633640572715,
+        "revocacao": 0.531713548238895,
+        "falso_alarme_negativo_facil": 0.6296296296296297,
+        "falso_alarme_negativo_dificil": 0.49019607843137253,
+        "limiar_prob": 0.8000000000000002
+      },
+      "U-Net": {
+        "iou": 0.7352197856161702,
+        "f1": 0.8474082553814315,
+        "precisao": 0.8711309031129788,
+        "revocacao": 0.8249433866794561,
+        "falso_alarme_negativo_facil": 0.018518518518518517,
+        "falso_alarme_negativo_dificil": 0.0196078431372549,
+        "limiar_prob": 0.5499999999999999
+      }
+    },
+    "B_espacial_tapajos": {
+      "Limiar espectral": {
+        "iou": 0.1618033793565674,
+        "f1": 0.27853831763887227,
+        "precisao": 0.37935440313937296,
+        "revocacao": 0.2200567084800326,
+        "falso_alarme_negativo_facil": 0.30833333333333335,
+        "falso_alarme_negativo_dificil": 0.1,
+        "regra": "NDVI < 0.30"
+      },
+      "Random Forest": {
+        "iou": 0.34130489781910656,
+        "f1": 0.508914711895932,
+        "precisao": 0.6087829657744912,
+        "revocacao": 0.43719477091418923,
+        "falso_alarme_negativo_facil": 0.425,
+        "falso_alarme_negativo_dificil": 0.2833333333333333,
+        "limiar_prob": 0.8000000000000002
+      },
+      "U-Net": {
+        "iou": 0.6792799690611706,
+        "f1": 0.8090133647469556,
+        "precisao": 0.7707659956986654,
+        "revocacao": 0.8512547926106657,
+        "falso_alarme_negativo_facil": 0.05,
+        "falso_alarme_negativo_dificil": 0.06666666666666667,
+        "limiar_prob": 0.49999999999999994
+      }
+    },
+    "B_espacial_kayapo": {
+      "Limiar espectral": {
+        "iou": 0.17291099434476873,
+        "f1": 0.29484077679971477,
+        "precisao": 0.18533250896400577,
+        "revocacao": 0.7206610985625174,
+        "falso_alarme_negativo_facil": 0.9083333333333333,
+        "falso_alarme_negativo_dificil": 0.9666666666666667,
+        "regra": "BSI > -0.08"
+      },
+      "Random Forest": {
+        "iou": 0.2026369114528557,
+        "f1": 0.33698768019361464,
+        "precisao": 0.22176255252625324,
+        "revocacao": 0.7014553639588886,
+        "falso_alarme_negativo_facil": 0.9666666666666667,
+        "falso_alarme_negativo_dificil": 0.975,
+        "limiar_prob": 0.8000000000000002
+      },
+      "U-Net": {
+        "iou": 0.6566621831179996,
+        "f1": 0.7927532719822183,
+        "precisao": 0.8014605253513505,
+        "revocacao": 0.7842331804904792,
+        "falso_alarme_negativo_facil": 0.06666666666666667,
+        "falso_alarme_negativo_dificil": 0.15,
+        "limiar_prob": 0.44999999999999996
+      }
+    },
+    "B_espacial_yanomami": {
+      "Limiar espectral": {
+        "iou": 0.18198176151781023,
+        "f1": 0.3079265136614684,
+        "precisao": 0.3087346428988834,
+        "revocacao": 0.30712260402097596,
+        "falso_alarme_negativo_facil": 0.5545454545454546,
+        "falso_alarme_negativo_dificil": 0.5192307692307693,
+        "regra": "NDVI < 0.42"
+      },
+      "Random Forest": {
+        "iou": 0.19002846949752508,
+        "f1": 0.31936793844564454,
+        "precisao": 0.27553037207873626,
+        "revocacao": 0.3797941271400262,
+        "falso_alarme_negativo_facil": 0.6636363636363637,
+        "falso_alarme_negativo_dificil": 0.6538461538461539,
+        "limiar_prob": 0.8500000000000002
+      },
+      "U-Net": {
+        "iou": 0.5740443813243388,
+        "f1": 0.7293877963483603,
+        "precisao": 0.7597068674513106,
+        "revocacao": 0.7013958540843135,
+        "falso_alarme_negativo_facil": 0.07272727272727272,
+        "falso_alarme_negativo_dificil": 0.1346153846153846,
+        "limiar_prob": 0.49999999999999994
+      }
+    },
+    "C_temporal": {
+      "Limiar espectral": {
+        "iou": 0.18030061266448075,
+        "f1": 0.30551642645928895,
+        "precisao": 0.27610886221780334,
+        "revocacao": 0.34193493747495907,
+        "falso_alarme_negativo_facil": 0.45294117647058824,
+        "falso_alarme_negativo_dificil": 0.41818181818181815,
+        "regra": "NDVI < 0.40",
+        "revocacao_garimpo_novo": 0.31757606850134973
+      },
+      "Random Forest": {
+        "iou": 0.31422510750091515,
+        "f1": 0.4781906930669354,
+        "precisao": 0.6467070135673317,
+        "revocacao": 0.3793430120381198,
+        "falso_alarme_negativo_facil": 0.45294117647058824,
+        "falso_alarme_negativo_dificil": 0.48484848484848486,
+        "limiar_prob": 0.9000000000000002,
+        "revocacao_garimpo_novo": 0.3141803168553874
+      },
+      "U-Net": {
+        "iou": 0.6529962915340541,
+        "f1": 0.7900759304523841,
+        "precisao": 0.8770849536205885,
+        "revocacao": 0.7187719532547007,
+        "falso_alarme_negativo_facil": 0.041176470588235294,
+        "falso_alarme_negativo_dificil": 0.048484848484848485,
+        "limiar_prob": 0.5499999999999999,
+        "revocacao_garimpo_novo": 0.5913005240206677
+      },
+      "px_garimpo_novo": 163734
+    }
+  },
+  "tempos_s": {
+    "A_aleatorio_rf": 41.12049603462219,
+    "A_aleatorio_unet": 385.96037197113037,
+    "B_espacial_tapajos_rf": 36.8526029586792,
+    "B_espacial_tapajos_unet": 266.83302998542786,
+    "B_espacial_kayapo_rf": 48.40864276885986,
+    "B_espacial_kayapo_unet": 379.3072156906128,
+    "B_espacial_yanomami_rf": 41.98416519165039,
+    "B_espacial_yanomami_unet": 428.9463703632355,
+    "C_temporal_rf": 46.49337029457092,
+    "C_temporal_unet": 171.9044966697693
+  },
+  "parametros": {
+    "base": 32,
+    "epocas": 40,
+    "lote": 16,
+    "lr": 0.002,
+    "seed": 44,
+    "dados": "C:\\Users\\danizelle\\Documents\\UNB\\11 Semestre\\IA\\Projeto 4\\recortes",
+    "rapido": false
+  },
+  "n_parametros_unet": 7764769
+}

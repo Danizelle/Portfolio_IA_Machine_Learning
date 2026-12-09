@@ -1,0 +1,48 @@
+[dados] 16334 genes x 11060 amostras | Primary Tumor=9701, Solid Tissue Normal=737, Metastatic=395, Primary Blood Derived Cancer - Peripheral Blood=173, Recurrent Tumor=42, Additional - New Primary=11, Additional Metastatic=1
+[dados] 29 tipos | primários usáveis: 8832 (retirados 728 primários de pacientes com metástase/normal no teste)
+[dados] treino=5299 calibração=1766 teste primário=1767 | 3000 genes de maior variância (no treino)
+
+=== modelo: regressão logística L2 (C escolhido por validação no treino) ===
+   C escolhido = 0.1 (25s)
+
+=== E5/E6: acerto do 1º palpite ===
+   primários (teste)        n= 1767 | tipo=0.964 órgão=0.986 top-3=0.998
+   metástases de melanoma   n=  369 | tipo=0.930 órgão=0.930 top-3=0.978
+   outras metástases        n=   26 | tipo=0.808 órgão=0.808 top-3=0.923
+      real=HNSC  previsto=HNSC  top-3=['HNSC', 'CESC', 'THYM']
+      real=HNSC  previsto=HNSC  top-3=['HNSC', 'LUSC', 'BLCA']
+      real=PRAD  previsto=PRAD  top-3=['PRAD', 'BRCA', 'LUAD']
+      real=PAAD  previsto=PAAD  top-3=['PAAD', 'PCPG', 'LUAD']
+      real=SARC  previsto=LUAD  top-3=['LUAD', 'SARC', 'MESO']
+      real=CESC  previsto=UCEC  top-3=['UCEC', 'OV', 'LUAD']
+      real=CESC  previsto=CESC  top-3=['CESC', 'HNSC', 'BLCA']
+      real=COAD  previsto=COAD  top-3=['COAD', 'READ', 'STAD']
+      real=BRCA  previsto=BRCA  top-3=['BRCA', 'PRAD', 'LUAD']
+      real=BRCA  previsto=BRCA  top-3=['BRCA', 'LUAD', 'BLCA']
+      real=BRCA  previsto=LIHC  top-3=['LIHC', 'PAAD', 'BRCA']
+      real=BRCA  previsto=SARC  top-3=['SARC', 'MESO', 'OV']
+      real=BRCA  previsto=BRCA  top-3=['BRCA', 'LUSC', 'LUAD']
+      real=BRCA  previsto=BRCA  top-3=['BRCA', 'PRAD', 'THYM']
+      real=BRCA  previsto=BRCA  top-3=['BRCA', 'CESC', 'PRAD']
+      real=THCA  previsto=THCA  top-3=['THCA', 'KICH', 'MESO']
+      real=THCA  previsto=THCA  top-3=['THCA', 'PAAD', 'MESO']
+      real=THCA  previsto=THCA  top-3=['THCA', 'LUAD', 'KIRP']
+      real=THCA  previsto=THCA  top-3=['THCA', 'KIRP', 'THYM']
+      real=THCA  previsto=THCA  top-3=['THCA', 'LUAD', 'KIRP']
+      real=THCA  previsto=THCA  top-3=['THCA', 'KIRP', 'OV']
+      real=THCA  previsto=THCA  top-3=['THCA', 'KIRP', 'THYM']
+      real=THCA  previsto=THCA  top-3=['THCA', 'LUAD', 'KIRP']
+      real=PCPG  previsto=PCPG  top-3=['PCPG', 'ACC', 'SARC']
+      real=PCPG  previsto=PCPG  top-3=['PCPG', 'LGG', 'SARC']
+      real=ESCA  previsto=LUSC  top-3=['LUSC', 'ESCA', 'LUAD']
+   tecido normal (órgão)    n=  728 | tipo=0.734 órgão=0.897 top-3=0.960
+      erros de órgão mais comuns (real -> previsto): UCEC->SARC (15), BRCA->SARC (14), STAD->ESCA (7), LUSC->MESO (6), BLCA->SARC (5), UCEC->OV (5)
+
+=== E7: predição conformal (calibrada em primários) ===
+   alfa=0.01 (meta 99%) | primários : cob=0.991 tam=1.16 | metástases melanoma: cob=0.967 tam=1.31 | outras metástases: cob=0.923 tam=1.50 | tecido : cob=0.946 tam=1.65
+   alfa=0.05 (meta 95%) | primários : cob=0.954 tam=0.98 | metástases melanoma: cob=0.905 tam=0.93 | outras metástases: cob=0.808 tam=0.96 | tecido : cob=0.782 tam=0.86
+   alfa=0.10 (meta 90%) | primários : cob=0.903 tam=0.91 | metástases melanoma: cob=0.835 tam=0.85 | outras metástases: cob=0.769 tam=0.85 | tecido : cob=0.620 tam=0.66
+   alfa=0.20 (meta 80%) | primários : cob=0.795 tam=0.80 | metástases melanoma: cob=0.694 tam=0.70 | outras metástases: cob=0.615 tam=0.62 | tecido : cob=0.468 tam=0.48
+   alfa=0,05: cobertura por tipo nos primários, os 5 piores: READ=0.57, ESCA=0.74, COAD=0.82, LUSC=0.90, SKCM=0.90
+
+[fim] 69s | figs/fig_p1_metastases.png, results/p1_metastases.json

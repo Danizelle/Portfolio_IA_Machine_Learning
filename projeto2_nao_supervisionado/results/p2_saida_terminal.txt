@@ -1,0 +1,66 @@
+[dados] 39412 cartas no arquivo -> 32119 usadas (descartadas: {'não legal': 2694, 'layout': 3992, 'sem texto': 601, 'terreno básico': 6})
+[dados] cartas por cor: Branco=4805, Azul=4725, Preto=4782, Vermelho=4775, Verde=4609, Multicolor=5634, Incolor=2789
+[texto] TF-IDF 32119 x 8000 termos -> LSA 100 dimensões (3s)
+
+=== escolha do número de grupos ===
+   silhueta por k: [k=8: 0.097] [k=12: 0.115] [k=16: 0.125] [k=20: 0.126] [k=24: 0.148] [k=30: 0.176] [k=40: 0.172]
+   k escolhido pela silhueta: 30
+
+=== E1: seis formas de agrupar, avaliadas com a cor e o tipo (rótulos só no fim) ===
+   k-means: 1s
+   NMF: 7s
+   GMM: 1s
+   UMAP+HDBSCAN: 135s
+   Aleatório (piso)         k= 30 ruído=0% | ARI(cor)=-0.000 NMI(cor)=0.001 NMI(tipo)=0.002 silhueta=-0.020
+   k-means (TF-IDF)         k= 30 ruído=0% | ARI(cor)=0.021 NMI(cor)=0.068 NMI(tipo)=0.115 silhueta=0.144
+   k-means (LSA)            k= 30 ruído=0% | ARI(cor)=0.021 NMI(cor)=0.070 NMI(tipo)=0.091 silhueta=0.110
+   NMF (tópico dominante)   k= 30 ruído=0% | ARI(cor)=0.024 NMI(cor)=0.070 NMI(tipo)=0.135 silhueta=0.144
+   GMM (LSA, 30 dim.)       k= 30 ruído=0% | ARI(cor)=0.024 NMI(cor)=0.069 NMI(tipo)=0.131 silhueta=0.138
+   UMAP + HDBSCAN           k= 95 ruído=15% | ARI(cor)=0.017 NMI(cor)=0.086 NMI(tipo)=0.125 silhueta=0.118
+
+=== E2: anatomia dos grupos do k-means em LSA ===
+   grupo   n   cor dominante (pureza) | termos típicos | cartas centrais
+    18  6702   Azul       (18%) | counter, as, on, counter on, n counter, destroy | Phylactery Lich; Dramatist's Puppet; Quarry Hauler
+    19  1778   Vermelho   (54%) | deals, damage, damage to, n damage, deals n, to | Chandra, Pyrogenius; Fire and Brimstone; Farideh's Fireball
+    13  1602   Azul       (24%) | return, graveyard to, from your, return target, hand, your graveyard | Sam's Desperate Rescue; Aether Helix; Disturbed Burial
+    21  1600   Vermelho   (18%) | gains, until end, of turn, end of, until, end | Undying Evil; Shriek of Dread; Baton of Morale
+    24  1591   Azul       (37%) | a card, draw, draw a, card, discard, discard a | Deduce; Steady Progress; Contentious Plan
+    20  1434   Multicolor (22%) | token, create a, creature token, create, n corpal, a n | Hard Evidence; Call of the Conclave; Trumpeting Herd
+     5  1337   Preto      (38%) | life, n life, you gain, gain n, gain, loses n | Qarsi Sadist; Dakmor Ghoul; Highway Robber
+     6  1288   Multicolor (47%) | add, simtap add, simtap, add simcor, this land, land enters | Tangled Florahedron // Tangled Vale; Library; Dining Room
+    15  1171   Verde      (24%) | n until, gets, gets n, until end, of turn, end of | Deceive the Messenger; Jace's Scrutiny; Auspicious Arrival
+    17  1111   Azul       (19%) | simcor, simgen simcor, simgen, simcor simcor, regenerate, simcor regenerate | Echoes of the Kin Tree; Spikewheel Acrobat; Brotherhood Ambushers
+    16   972   Azul       (24%) | can't, can't be, creature can't, be, be blocked, blocked | Inkfathom Infiltrator; Tormented Soul; Changeling Outcast
+    10   939   Branco     (30%) | get n, get, control get, creatures, creatures you, you control | Faerie Noble; Summon: Choco/Mog; Battle Frenzy
+     2   933   Preto      (23%) | upkeep, beginning, beginning of, the beginning, at the, at | Growing Ranks; Tolarian Serpent; Think Tank
+    25   916   Multicolor (26%) | beginning of, the beginning, beginning, at the, at, end step | Lighthouse Chronologist; Determined Iteration; Crystal Golem
+    22   915   Vermelho   (25%) | top, library, the top, top card, card of, of your | Fblthp, Lost on the Range; Precognition Field; Korlessa, Scale Singer
+     1   725   Preto      (26%) | the battlefield, battlefield, under, battlefield under, the, to the | Slip On the Ring; Soulherder; Faceless Devourer
+     0   720   Multicolor (30%) | instant, or sorcery, instant or, sorcery, spell, sorcery spell | Unbound Flourishing; Harness the Storm; Thousand-Year Storm
+    29   659   Verde      (25%) | your library, library, of your, cards of, top, the top | Gift of the Gargantuan; Ancient Stirrings; Dig Through Time
+     8   596   Vermelho   (70%) | to any, any target, any, n damage, deals n, deals | Arc Trail; Boulder Dash; Volt Charge
+    23   583   Incolor    (55%) | equipped creature, equipped, equip, equip simgen, creature gets, gets n | Steelclaw Lance; Dúnedain Blade; Thinking Cap
+     3   581   Azul       (23%) | less to, simgen less, cast, to cast, less, costs | Urza's Filter; Uthros Psionicist; Helm of Awakening
+    12   557   Branco     (26%) | tokens, creature tokens, create, n corpal, create two, corpal | Recruitment Drive; Carrion Call; Release the Dogs
+    14   540   Branco     (57%) | prevent, would, dealt, be dealt, damage that, that would | Kjeldoran Royal Guard; Shield of the Ages; Oracle's Attendants
+     9   533   Branco     (39%) | strike, first strike, first, strike until, gains first, double strike | Gearshift Ace; Deft Duelist; Livonya Silone
+    11   511   Verde      (44%) | onto the, onto, search, library for, then shuffle, search your | Into the North; Terramorph; Coming Attraction
+     7   480   Verde      (23%) | search your, search, shuffle, then shuffle, into your, library for | Illicit Shipment; Cateran Summons; Eerie Procession
+    27   413   Azul       (36%) | flying, flying when, prowess, with flying, flying vigilance, flash flying | Aven Squire; Waveskimmer Aven; Conclave Equenaut
+    26   371   Azul       (36%) | a copy, copy of, copy, that's a, token that's, a token | The Apprentice's Folly; Reg Barclay, Fidgety Fantasist; Quantum Misalignment
+     4   362   Vermelho   (30%) | simcor this, n until, creature gets, gets n, gets, of turn | Chartooth Cougar; Kjeldoran Knight; Soltari Crusader
+    28   199   Verde      (45%) | trample, shroud, have trample, cascade, exalted, rampage n | Rhox Charger; Inkwell Leviathan; Kodama of the North Tree
+
+=== E3: vazamento de cor no texto ===
+   NMI(cor): sem pistas=0.070 | com palavras/símbolos de cor=0.077  (ARI: 0.021 -> 0.022)
+
+=== E4: vizinhança e atipicidade ===
+   Counterspell: Cancel (1.00); Out of Bounds (1.00); Forceful Denial (1.00); Saruman's Trickery (1.00); Frazzle (0.99); Neutralizing Blast (0.99); Fuel for the Cause (0.98); Sinister Sabotage (0.98)
+   Lightning Bolt: Explosive Impact (1.00); Bee Sting (1.00); Precision Bolt (1.00); Open Fire (1.00); Zuko's Offense (1.00); Lightning Blast (1.00); Tarfire (1.00); Fire Ambush (1.00)
+   Swords to Plowshares: Infernal Reckoning (0.82); Essence Backlash (0.79); Phthisis (0.79); Backlash (0.78); Selfless Exorcist (0.78); Traitor's Roar (0.77); Kiku's Shadow (0.76); Wrack with Madness (0.76)
+   Sol Ring: Ur-Golem's Eye (1.00); Weaver of Currents (1.00); Sisay's Ring (1.00); Sunastian Falconer (1.00); Kozilek's Channeler (1.00); Palladium Myr (1.00); Thran Dynamo (0.99); Muraganda Raceway (0.99)
+   mais atípicas: Sapseep Forest (2476579728.8); Jaheira, Friend of the Forest (2454746309.1); Strength of the Harvest // Haven of the Harvest (2382401819.6); Riftstone Portal (2292440630.5); Smoldering Spires (2080907646.2); Orochi Merge-Keeper (2057729751.5); Foundry Champion (1943811329.0); Rimrock Knight // Boulder Rush (1866429793.2); Priest of Titania (1788609435.4); Glimmerpost (1766447169.5); Glasswing Grace // Age-Graced Chapel (1757327458.0); Makindi Stampede // Makindi Mesas (1695952376.2); Vastwood Fortification // Vastwood Thicket (1693316339.2); Karametra's Acolyte (1639748403.0); Crypt of the Eternals (1622881315.5)
+
+[figuras]
+
+[fim] 181s | figuras em figs/, números em results/p2_resultados.json

@@ -1,0 +1,175 @@
+{
+  "resultados": {
+    "A_aleatorio": {
+      "Limiar espectral": {
+        "iou": 0.15129939661419953,
+        "f1": 0.2628324084232973,
+        "precisao": 0.1637137000981324,
+        "revocacao": 0.6661393539597749,
+        "falso_alarme_negativo_facil": 0.75,
+        "falso_alarme_negativo_dificil": 0.7692307692307693,
+        "regra": "BSI > -0.08"
+      },
+      "Random Forest": {
+        "iou": 0.32324455865641666,
+        "f1": 0.4885635939960027,
+        "precisao": 0.4519924170977299,
+        "revocacao": 0.5315737819524612,
+        "falso_alarme_negativo_facil": 0.6346153846153846,
+        "falso_alarme_negativo_dificil": 0.6346153846153846,
+        "limiar_prob": 0.8500000000000002
+      },
+      "U-Net": {
+        "iou": 0.6611491197693898,
+        "f1": 0.7960141710350174,
+        "precisao": 0.800644216558315,
+        "revocacao": 0.7914373677983724,
+        "falso_alarme_negativo_facil": 0.0,
+        "falso_alarme_negativo_dificil": 0.11538461538461539,
+        "limiar_prob": 0.49999999999999994
+      }
+    },
+    "B_espacial_tapajos": {
+      "Limiar espectral": {
+        "iou": 0.1618033793565674,
+        "f1": 0.27853831763887227,
+        "precisao": 0.37935440313937296,
+        "revocacao": 0.2200567084800326,
+        "falso_alarme_negativo_facil": 0.30833333333333335,
+        "falso_alarme_negativo_dificil": 0.1,
+        "regra": "NDVI < 0.30"
+      },
+      "Random Forest": {
+        "iou": 0.3227369854222135,
+        "f1": 0.4879836112229022,
+        "precisao": 0.6782412167130764,
+        "revocacao": 0.38108353143443474,
+        "falso_alarme_negativo_facil": 0.39166666666666666,
+        "falso_alarme_negativo_dificil": 0.20833333333333334,
+        "limiar_prob": 0.8500000000000002
+      },
+      "U-Net": {
+        "iou": 0.6907444748591289,
+        "f1": 0.817089140470716,
+        "precisao": 0.8618205439884593,
+        "revocacao": 0.7767720420927309,
+        "falso_alarme_negativo_facil": 0.041666666666666664,
+        "falso_alarme_negativo_dificil": 0.05,
+        "limiar_prob": 0.44999999999999996
+      }
+    },
+    "B_espacial_kayapo": {
+      "Limiar espectral": {
+        "iou": 0.17071298511792435,
+        "f1": 0.2916393467707692,
+        "precisao": 0.18107042653607447,
+        "revocacao": 0.7490231582960069,
+        "falso_alarme_negativo_facil": 0.975,
+        "falso_alarme_negativo_dificil": 0.9833333333333333,
+        "regra": "BSI > -0.10"
+      },
+      "Random Forest": {
+        "iou": 0.25136034821358527,
+        "f1": 0.4017393528129956,
+        "precisao": 0.3146046882666498,
+        "revocacao": 0.5556296244624546,
+        "falso_alarme_negativo_facil": 0.825,
+        "falso_alarme_negativo_dificil": 0.95,
+        "limiar_prob": 0.9000000000000002
+      },
+      "U-Net": {
+        "iou": 0.6095960302540113,
+        "f1": 0.7574522039021314,
+        "precisao": 0.8471081484847693,
+        "revocacao": 0.6849578658722899,
+        "falso_alarme_negativo_facil": 0.008333333333333333,
+        "falso_alarme_negativo_dificil": 0.058333333333333334,
+        "limiar_prob": 0.5999999999999999
+      }
+    },
+    "B_espacial_yanomami": {
+      "Limiar espectral": {
+        "iou": 0.17585975271263674,
+        "f1": 0.2991168841470065,
+        "precisao": 0.2668399387650961,
+        "revocacao": 0.34027674143382186,
+        "falso_alarme_negativo_facil": 0.5909090909090909,
+        "falso_alarme_negativo_dificil": 0.5961538461538461,
+        "regra": "NDVI < 0.47"
+      },
+      "Random Forest": {
+        "iou": 0.20717273823525034,
+        "f1": 0.3432362770851061,
+        "precisao": 0.2949036463429988,
+        "revocacao": 0.41051714623844743,
+        "falso_alarme_negativo_facil": 0.6727272727272727,
+        "falso_alarme_negativo_dificil": 0.7019230769230769,
+        "limiar_prob": 0.8000000000000002
+      },
+      "U-Net": {
+        "iou": 0.49212116054226723,
+        "f1": 0.6596262737315787,
+        "precisao": 0.7611729941717958,
+        "revocacao": 0.5819847365334092,
+        "falso_alarme_negativo_facil": 0.1,
+        "falso_alarme_negativo_dificil": 0.16346153846153846,
+        "limiar_prob": 0.39999999999999997
+      }
+    },
+    "C_temporal": {
+      "Limiar espectral": {
+        "iou": 0.18030061266448075,
+        "f1": 0.30551642645928895,
+        "precisao": 0.27610886221780334,
+        "revocacao": 0.34193493747495907,
+        "falso_alarme_negativo_facil": 0.45294117647058824,
+        "falso_alarme_negativo_dificil": 0.41818181818181815,
+        "regra": "NDVI < 0.40",
+        "revocacao_garimpo_novo": 0.31757606850134973
+      },
+      "Random Forest": {
+        "iou": 0.3200134536269818,
+        "f1": 0.48486392732996086,
+        "precisao": 0.5188308629695492,
+        "revocacao": 0.4550712221943537,
+        "falso_alarme_negativo_facil": 0.5588235294117647,
+        "falso_alarme_negativo_dificil": 0.6060606060606061,
+        "limiar_prob": 0.8500000000000002,
+        "revocacao_garimpo_novo": 0.3843062528247035
+      },
+      "U-Net": {
+        "iou": 0.6672677127762412,
+        "f1": 0.8004325971923779,
+        "precisao": 0.879369268067571,
+        "revocacao": 0.7345001199794569,
+        "falso_alarme_negativo_facil": 0.047058823529411764,
+        "falso_alarme_negativo_dificil": 0.04242424242424243,
+        "limiar_prob": 0.44999999999999996,
+        "revocacao_garimpo_novo": 0.5932426985232144
+      },
+      "px_garimpo_novo": 163734
+    }
+  },
+  "tempos_s": {
+    "A_aleatorio_rf": 19.687732458114624,
+    "A_aleatorio_unet": 276.10105991363525,
+    "B_espacial_tapajos_rf": 33.5604202747345,
+    "B_espacial_tapajos_unet": 207.1561315059662,
+    "B_espacial_kayapo_rf": 34.37387990951538,
+    "B_espacial_kayapo_unet": 208.75757932662964,
+    "B_espacial_yanomami_rf": 29.51394033432007,
+    "B_espacial_yanomami_unet": 216.57830047607422,
+    "C_temporal_rf": 42.037413120269775,
+    "C_temporal_unet": 140.2942295074463
+  },
+  "parametros": {
+    "base": 32,
+    "epocas": 40,
+    "lote": 16,
+    "lr": 0.002,
+    "seed": 42,
+    "dados": "recortes",
+    "rapido": false
+  },
+  "n_parametros_unet": 7764769
+}

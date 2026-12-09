@@ -1,0 +1,52 @@
+[dados] 1038 recortes | 9 canais ['B02', 'B03', 'B04', 'B08', 'B11', 'B12', 'NDVI', 'MNDWI', 'BSI']
+   Tapajós   2022: 180 recortes
+   Tapajós   2024: 180 recortes
+   Kayapó    2022: 180 recortes
+   Kayapó    2024: 180 recortes
+   Yanomami  2022: 139 recortes
+   Yanomami  2024: 179 recortes
+[checagem] refletância mediana da floresta: vermelho=0.029 NIR=0.296 (esperado ~0,02-0,05 e ~0,20-0,40)
+[dados] fração de pixels de garimpo: 5.39% (desbalanceamento)
+[contexto] 9 -> 45 atributos por pixel (média e desvio em 5x5 e 15x15)
+
+=== A_aleatorio: treino=724 validação=158 teste=156 ===
+   RF                           IoU=0.323 F1=0.489 P=0.452 R=0.532 alarme(fácil)=0.63 alarme(difícil)=0.63
+   RF + pós-proc.               IoU=0.399 F1=0.570 P=0.616 R=0.531 alarme(fácil)=0.37 alarme(difícil)=0.37
+      (pós-processamento escolhido na validação: k=7, área mínima=50 px; 57s)
+   RF + contexto                IoU=0.586 F1=0.739 P=0.768 R=0.711 alarme(fácil)=0.31 alarme(difícil)=0.35
+   RF + contexto + pós-proc.    IoU=0.610 F1=0.758 P=0.817 R=0.707 alarme(fácil)=0.08 alarme(difícil)=0.17
+      (pós-processamento escolhido na validação: k=11, área mínima=200 px; 100s)
+
+=== B_espacial_tapajos: treino=574 validação=104 teste=360 ===
+   RF                           IoU=0.323 F1=0.488 P=0.678 R=0.381 alarme(fácil)=0.39 alarme(difícil)=0.21
+   RF + pós-proc.               IoU=0.304 F1=0.467 P=0.829 R=0.325 alarme(fácil)=0.24 alarme(difícil)=0.08
+      (pós-processamento escolhido na validação: k=9, área mínima=0 px; 61s)
+   RF + contexto                IoU=0.588 F1=0.740 P=0.728 R=0.752 alarme(fácil)=0.32 alarme(difícil)=0.22
+   RF + contexto + pós-proc.    IoU=0.608 F1=0.756 P=0.787 R=0.728 alarme(fácil)=0.14 alarme(difícil)=0.05
+      (pós-processamento escolhido na validação: k=11, área mínima=400 px; 105s)
+
+=== B_espacial_kayapo: treino=574 validação=104 teste=360 ===
+   RF                           IoU=0.251 F1=0.402 P=0.315 R=0.556 alarme(fácil)=0.82 alarme(difícil)=0.95
+   RF + pós-proc.               IoU=0.330 F1=0.496 P=0.443 R=0.563 alarme(fácil)=0.56 alarme(difícil)=0.76
+      (pós-processamento escolhido na validação: k=11, área mínima=25 px; 65s)
+   RF + contexto                IoU=0.464 F1=0.634 P=0.835 R=0.511 alarme(fácil)=0.34 alarme(difícil)=0.46
+   RF + contexto + pós-proc.    IoU=0.472 F1=0.642 P=0.875 R=0.507 alarme(fácil)=0.06 alarme(difícil)=0.17
+      (pós-processamento escolhido na validação: k=11, área mínima=200 px; 102s)
+
+=== B_espacial_yanomami: treino=612 validação=108 teste=318 ===
+   RF                           IoU=0.207 F1=0.343 P=0.295 R=0.411 alarme(fácil)=0.67 alarme(difícil)=0.70
+   RF + pós-proc.               IoU=0.213 F1=0.351 P=0.349 R=0.353 alarme(fácil)=0.42 alarme(difícil)=0.35
+      (pós-processamento escolhido na validação: k=11, área mínima=0 px; 60s)
+   RF + contexto                IoU=0.335 F1=0.502 P=0.418 R=0.627 alarme(fácil)=0.47 alarme(difícil)=0.58
+   RF + contexto + pós-proc.    IoU=0.350 F1=0.518 P=0.451 R=0.609 alarme(fácil)=0.36 alarme(difícil)=0.47
+      (pós-processamento escolhido na validação: k=11, área mínima=200 px; 103s)
+
+=== C_temporal: treino=423 validação=76 teste=499 ===
+   RF                           IoU=0.320 F1=0.485 P=0.519 R=0.455 alarme(fácil)=0.56 alarme(difícil)=0.61
+   RF + pós-proc.               IoU=0.358 F1=0.528 P=0.696 R=0.425 alarme(fácil)=0.26 alarme(difícil)=0.28
+      (pós-processamento escolhido na validação: k=9, área mínima=50 px; 81s)
+   RF + contexto                IoU=0.569 F1=0.726 P=0.807 R=0.659 alarme(fácil)=0.28 alarme(difícil)=0.33
+   RF + contexto + pós-proc.    IoU=0.580 F1=0.734 P=0.859 R=0.641 alarme(fácil)=0.05 alarme(difícil)=0.08
+      (pós-processamento escolhido na validação: k=9, área mínima=400 px; 113s)
+
+[fim] 861s | results/p4_controle_rotulo.json

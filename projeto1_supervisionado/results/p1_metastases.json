@@ -1,0 +1,604 @@
+{
+  "classes": [
+    "ACC",
+    "BLCA",
+    "BRCA",
+    "CESC",
+    "COAD",
+    "ESCA",
+    "GBM",
+    "HNSC",
+    "KICH",
+    "KIRC",
+    "KIRP",
+    "LGG",
+    "LIHC",
+    "LUAD",
+    "LUSC",
+    "MESO",
+    "OV",
+    "PAAD",
+    "PCPG",
+    "PRAD",
+    "READ",
+    "SARC",
+    "SKCM",
+    "STAD",
+    "TGCT",
+    "THCA",
+    "THYM",
+    "UCEC",
+    "UVM"
+  ],
+  "C": 0.1,
+  "n": {
+    "treino": 5299,
+    "calibracao": 1766,
+    "teste": 1767
+  },
+  "acerto": {
+    "primários (teste)": 0.9643463497453311,
+    "metástases de melanoma": 0.9295392953929539,
+    "outras metástases": 0.8076923076923077,
+    "tecido normal: tipo exato": 0.7335164835164835,
+    "tecido normal: órgão certo": 0.896978021978022
+  },
+  "detalhes": {
+    "primários (teste)": {
+      "n": 1767,
+      "acerto_tipo": 0.9643463497453311,
+      "acerto_orgao": 0.9858517260894171,
+      "acerto_top3": 0.9977362761743067,
+      "f1_macro": 0.9532432194422613
+    },
+    "metástases de melanoma": {
+      "n": 369,
+      "acerto_tipo": 0.9295392953929539,
+      "acerto_orgao": 0.9295392953929539,
+      "acerto_top3": 0.978319783197832
+    },
+    "outras metástases": {
+      "n": 26,
+      "acerto_tipo": 0.8076923076923077,
+      "acerto_orgao": 0.8076923076923077,
+      "acerto_top3": 0.9230769230769231,
+      "casos": [
+        {
+          "real": "HNSC",
+          "previsto": "HNSC",
+          "top3": [
+            "HNSC",
+            "CESC",
+            "THYM"
+          ]
+        },
+        {
+          "real": "HNSC",
+          "previsto": "HNSC",
+          "top3": [
+            "HNSC",
+            "LUSC",
+            "BLCA"
+          ]
+        },
+        {
+          "real": "PRAD",
+          "previsto": "PRAD",
+          "top3": [
+            "PRAD",
+            "BRCA",
+            "LUAD"
+          ]
+        },
+        {
+          "real": "PAAD",
+          "previsto": "PAAD",
+          "top3": [
+            "PAAD",
+            "PCPG",
+            "LUAD"
+          ]
+        },
+        {
+          "real": "SARC",
+          "previsto": "LUAD",
+          "top3": [
+            "LUAD",
+            "SARC",
+            "MESO"
+          ]
+        },
+        {
+          "real": "CESC",
+          "previsto": "UCEC",
+          "top3": [
+            "UCEC",
+            "OV",
+            "LUAD"
+          ]
+        },
+        {
+          "real": "CESC",
+          "previsto": "CESC",
+          "top3": [
+            "CESC",
+            "HNSC",
+            "BLCA"
+          ]
+        },
+        {
+          "real": "COAD",
+          "previsto": "COAD",
+          "top3": [
+            "COAD",
+            "READ",
+            "STAD"
+          ]
+        },
+        {
+          "real": "BRCA",
+          "previsto": "BRCA",
+          "top3": [
+            "BRCA",
+            "PRAD",
+            "LUAD"
+          ]
+        },
+        {
+          "real": "BRCA",
+          "previsto": "BRCA",
+          "top3": [
+            "BRCA",
+            "LUAD",
+            "BLCA"
+          ]
+        },
+        {
+          "real": "BRCA",
+          "previsto": "LIHC",
+          "top3": [
+            "LIHC",
+            "PAAD",
+            "BRCA"
+          ]
+        },
+        {
+          "real": "BRCA",
+          "previsto": "SARC",
+          "top3": [
+            "SARC",
+            "MESO",
+            "OV"
+          ]
+        },
+        {
+          "real": "BRCA",
+          "previsto": "BRCA",
+          "top3": [
+            "BRCA",
+            "LUSC",
+            "LUAD"
+          ]
+        },
+        {
+          "real": "BRCA",
+          "previsto": "BRCA",
+          "top3": [
+            "BRCA",
+            "PRAD",
+            "THYM"
+          ]
+        },
+        {
+          "real": "BRCA",
+          "previsto": "BRCA",
+          "top3": [
+            "BRCA",
+            "CESC",
+            "PRAD"
+          ]
+        },
+        {
+          "real": "THCA",
+          "previsto": "THCA",
+          "top3": [
+            "THCA",
+            "KICH",
+            "MESO"
+          ]
+        },
+        {
+          "real": "THCA",
+          "previsto": "THCA",
+          "top3": [
+            "THCA",
+            "PAAD",
+            "MESO"
+          ]
+        },
+        {
+          "real": "THCA",
+          "previsto": "THCA",
+          "top3": [
+            "THCA",
+            "LUAD",
+            "KIRP"
+          ]
+        },
+        {
+          "real": "THCA",
+          "previsto": "THCA",
+          "top3": [
+            "THCA",
+            "KIRP",
+            "THYM"
+          ]
+        },
+        {
+          "real": "THCA",
+          "previsto": "THCA",
+          "top3": [
+            "THCA",
+            "LUAD",
+            "KIRP"
+          ]
+        },
+        {
+          "real": "THCA",
+          "previsto": "THCA",
+          "top3": [
+            "THCA",
+            "KIRP",
+            "OV"
+          ]
+        },
+        {
+          "real": "THCA",
+          "previsto": "THCA",
+          "top3": [
+            "THCA",
+            "KIRP",
+            "THYM"
+          ]
+        },
+        {
+          "real": "THCA",
+          "previsto": "THCA",
+          "top3": [
+            "THCA",
+            "LUAD",
+            "KIRP"
+          ]
+        },
+        {
+          "real": "PCPG",
+          "previsto": "PCPG",
+          "top3": [
+            "PCPG",
+            "ACC",
+            "SARC"
+          ]
+        },
+        {
+          "real": "PCPG",
+          "previsto": "PCPG",
+          "top3": [
+            "PCPG",
+            "LGG",
+            "SARC"
+          ]
+        },
+        {
+          "real": "ESCA",
+          "previsto": "LUSC",
+          "top3": [
+            "LUSC",
+            "ESCA",
+            "LUAD"
+          ]
+        }
+      ]
+    },
+    "tecido normal (órgão)": {
+      "n": 728,
+      "acerto_tipo": 0.7335164835164835,
+      "acerto_orgao": 0.896978021978022,
+      "acerto_top3": 0.9601648351648352,
+      "erros_orgao_mais_comuns": [
+        [
+          "UCEC",
+          "SARC",
+          15
+        ],
+        [
+          "BRCA",
+          "SARC",
+          14
+        ],
+        [
+          "STAD",
+          "ESCA",
+          7
+        ],
+        [
+          "LUSC",
+          "MESO",
+          6
+        ],
+        [
+          "BLCA",
+          "SARC",
+          5
+        ],
+        [
+          "UCEC",
+          "OV",
+          5
+        ],
+        [
+          "ESCA",
+          "STAD",
+          5
+        ],
+        [
+          "HNSC",
+          "BRCA",
+          3
+        ]
+      ],
+      "por_tipo": {
+        "BLCA": {
+          "n": 19,
+          "orgao": 0.7368421052631579
+        },
+        "BRCA": {
+          "n": 114,
+          "orgao": 0.868421052631579
+        },
+        "CESC": {
+          "n": 3,
+          "orgao": 0.0
+        },
+        "COAD": {
+          "n": 41,
+          "orgao": 1.0
+        },
+        "ESCA": {
+          "n": 11,
+          "orgao": 0.36363636363636365
+        },
+        "GBM": {
+          "n": 5,
+          "orgao": 1.0
+        },
+        "HNSC": {
+          "n": 44,
+          "orgao": 0.8636363636363636
+        },
+        "KICH": {
+          "n": 25,
+          "orgao": 1.0
+        },
+        "KIRC": {
+          "n": 72,
+          "orgao": 1.0
+        },
+        "KIRP": {
+          "n": 32,
+          "orgao": 1.0
+        },
+        "LIHC": {
+          "n": 50,
+          "orgao": 1.0
+        },
+        "LUAD": {
+          "n": 59,
+          "orgao": 0.9491525423728814
+        },
+        "LUSC": {
+          "n": 51,
+          "orgao": 0.8823529411764706
+        },
+        "PAAD": {
+          "n": 4,
+          "orgao": 0.75
+        },
+        "PCPG": {
+          "n": 3,
+          "orgao": 1.0
+        },
+        "PRAD": {
+          "n": 52,
+          "orgao": 0.9807692307692307
+        },
+        "READ": {
+          "n": 10,
+          "orgao": 1.0
+        },
+        "SARC": {
+          "n": 2,
+          "orgao": 0.5
+        },
+        "SKCM": {
+          "n": 1,
+          "orgao": 1.0
+        },
+        "STAD": {
+          "n": 35,
+          "orgao": 0.8
+        },
+        "THCA": {
+          "n": 59,
+          "orgao": 1.0
+        },
+        "THYM": {
+          "n": 2,
+          "orgao": 1.0
+        },
+        "UCEC": {
+          "n": 34,
+          "orgao": 0.4117647058823529
+        }
+      }
+    }
+  },
+  "conformal": {
+    "primários (teste)": {
+      "0.01": {
+        "cobertura": 0.990945104697227,
+        "tamanho_medio": 1.1578947368421053,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.0,
+        "um": 0.8715336728919072
+      },
+      "0.05": {
+        "cobertura": 0.9541595925297114,
+        "tamanho_medio": 0.9813242784380306,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.01867572156196944,
+        "um": 0.9813242784380306
+      },
+      "0.1": {
+        "cobertura": 0.9026598754951896,
+        "tamanho_medio": 0.9139784946236559,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.08602150537634409,
+        "um": 0.9139784946236559
+      },
+      "0.2": {
+        "cobertura": 0.7951329937747594,
+        "tamanho_medio": 0.7985285795132994,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.2014714204867006,
+        "um": 0.7985285795132994
+      }
+    },
+    "metástases de melanoma": {
+      "0.01": {
+        "cobertura": 0.967479674796748,
+        "tamanho_medio": 1.3089430894308942,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.0,
+        "um": 0.8292682926829268
+      },
+      "0.05": {
+        "cobertura": 0.9051490514905149,
+        "tamanho_medio": 0.9349593495934959,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.06504065040650407,
+        "um": 0.9349593495934959
+      },
+      "0.1": {
+        "cobertura": 0.8346883468834688,
+        "tamanho_medio": 0.8509485094850948,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.14905149051490515,
+        "um": 0.8509485094850948
+      },
+      "0.2": {
+        "cobertura": 0.6937669376693767,
+        "tamanho_medio": 0.6991869918699187,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.3008130081300813,
+        "um": 0.6991869918699187
+      }
+    },
+    "outras metástases": {
+      "0.01": {
+        "cobertura": 0.9230769230769231,
+        "tamanho_medio": 1.5,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.0,
+        "um": 0.6923076923076923
+      },
+      "0.05": {
+        "cobertura": 0.8076923076923077,
+        "tamanho_medio": 0.9615384615384616,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.038461538461538464,
+        "um": 0.9615384615384616
+      },
+      "0.1": {
+        "cobertura": 0.7692307692307693,
+        "tamanho_medio": 0.8461538461538461,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.15384615384615385,
+        "um": 0.8461538461538461
+      },
+      "0.2": {
+        "cobertura": 0.6153846153846154,
+        "tamanho_medio": 0.6153846153846154,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.38461538461538464,
+        "um": 0.6153846153846154
+      }
+    },
+    "tecido normal (órgão)": {
+      "0.01": {
+        "cobertura": 0.9464285714285714,
+        "tamanho_medio": 1.6456043956043955,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.0,
+        "um": 0.5961538461538461
+      },
+      "0.05": {
+        "cobertura": 0.7815934065934066,
+        "tamanho_medio": 0.8571428571428571,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.14285714285714285,
+        "um": 0.8571428571428571
+      },
+      "0.1": {
+        "cobertura": 0.6195054945054945,
+        "tamanho_medio": 0.6552197802197802,
+        "tamanho_mediano": 1.0,
+        "vazio": 0.3447802197802198,
+        "um": 0.6552197802197802
+      },
+      "0.2": {
+        "cobertura": 0.4684065934065934,
+        "tamanho_medio": 0.4766483516483517,
+        "tamanho_mediano": 0.0,
+        "vazio": 0.5233516483516484,
+        "um": 0.4766483516483517
+      }
+    }
+  },
+  "limiares": {
+    "0.01": 0.9640170931816101,
+    "0.05": 0.38941138982772827,
+    "0.1": 0.10949528217315674,
+    "0.2": 0.016289830207824707
+  },
+  "cobertura_por_tipo_alfa05": {
+    "ACC": 1.0,
+    "BLCA": 0.9743589743589743,
+    "BRCA": 0.9897959183673469,
+    "CESC": 0.95,
+    "COAD": 0.8170731707317073,
+    "ESCA": 0.7352941176470589,
+    "GBM": 0.9032258064516129,
+    "HNSC": 1.0,
+    "KICH": 1.0,
+    "KIRC": 0.946236559139785,
+    "KIRP": 0.9607843137254902,
+    "LGG": 0.9711538461538461,
+    "LIHC": 0.984375,
+    "LUAD": 0.9782608695652174,
+    "LUSC": 0.9,
+    "MESO": 0.9411764705882353,
+    "OV": 1.0,
+    "PAAD": 0.9705882352941176,
+    "PCPG": 1.0,
+    "PRAD": 1.0,
+    "READ": 0.5666666666666667,
+    "SARC": 1.0,
+    "SKCM": 0.9,
+    "STAD": 0.9090909090909091,
+    "TGCT": 0.9666666666666667,
+    "THCA": 1.0,
+    "THYM": 1.0,
+    "UCEC": 1.0,
+    "UVM": 1.0
+  }
+}
