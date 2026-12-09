@@ -10,7 +10,6 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.11-C9184A?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-Matplotlib%20%7C%20SciPy-FFB3C6?style=flat-square)](https://numpy.org/)
 
-*Quatro projetos com dados reais ou simulação fiel a protocolos experimentais, cada um com uma referência simples para comparação, validação que imita o uso real do modelo e testes de controle para checar as conclusões.*
 
 </div>
 
